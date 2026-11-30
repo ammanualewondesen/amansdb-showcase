@@ -99,3 +99,48 @@ are not included in this public showcase.
 Experimental infrastructure management application.
 Not represented as a production-qualified monitoring
 or security platform.
+
+## Application Demonstrations
+
+The following screenshots were captured from the actual
+application running in an isolated demonstration environment.
+
+All server records, IP addresses, application records and
+monitoring metrics shown are synthetic demonstration data.
+
+### Infrastructure Dashboard
+
+![Infrastructure Dashboard](screenshots/dashboard.png)
+
+### Infrastructure Analytics
+
+![Analytics](screenshots/analytics.png)
+
+### System Monitoring
+
+![Monitoring](screenshots/monitoring.png)
+
+### Server Management
+
+![Servers](screenshots/servers.png)
+
+### Application Management
+
+![Applications](screenshots/applications.png)
+
+### Mobile Experience
+
+<img src="screenshots/mobile-dashboard.png" width="390">
+
+## Demonstration Environment
+
+- Six synthetic servers.
+- Ten demonstration applications.
+- Five simulated container records.
+- Synthetic CPU, RAM and disk utilization metrics.
+- Authenticated application session.
+- Automated browser screenshots using Playwright and Chrome.
+
+The screenshots demonstrate the implemented application
+interfaces, not independently verified live infrastructure
+performance.
